@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tree Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- D3.js -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+<h1>🌳 Tree Visualizer</h1>
+
+<div class="controls">
+    <input id="treeInput" placeholder="[1,2,3,null,4,5]" />
+    <button onclick="visualizeTree()">Visualize</button>
+    
+</div>
+<button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+<div id="tree"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
